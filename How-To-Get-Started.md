@@ -5,7 +5,7 @@
 ### Collaboratori
 Se sei un collaboratore, puoi fare push e creare nuovi branch direttamente in questa repository principale.
 
- 1. Clona la repository in locale `git clone git@github.com:tom139/fragolina-di-bosco.git` _se vuoi usare SSH_.
+ 1. Clona la repository in locale `git clone git@github.com:qualaq/fragolina-di-bosco.git` _se vuoi usare SSH_.
  2. Ricordati di impostare `git config --local user.name "<tuo username>"` e `git config --local user.email "<username>@users.noreply.github.com"` se non vuoi che il tuo vero indirizzo email compaia nei commit.
 
 ## Contribuire
